@@ -274,8 +274,8 @@ export default function RecordModal({
                 {section === "artworks" || section === "new-arrivals"
                   ? "Artwork Images (Uploaded to Cloudinary via Multer)"
                   : section === "artists"
-                  ? "Master Artist Portrait (Avatar) [Uploaded to Cloudinary]"
-                  : "Cover / Display Image (Uploaded to Cloudinary)"}
+                    ? "Master Artist Portrait (Avatar) [Uploaded to Cloudinary]"
+                    : "Cover / Display Image (Uploaded to Cloudinary)"}
               </label>
 
               <div className="flex flex-col sm:flex-row items-center gap-4">
@@ -341,7 +341,7 @@ export default function RecordModal({
                     type="text"
                     value={formData.title || ""}
                     onChange={(e) => handleInputChange("title", e.target.value)}
-                    placeholder="e.g. Bundeli Kalavrat Cultural Art Poster"
+                    placeholder="e.g. Bundelikalavritt Cultural Art Poster"
                     className="w-full bg-[#F8F4EA] border border-[#B89555]/40 rounded-sm px-3 py-2 text-xs font-sans"
                   />
                 </div>
@@ -706,7 +706,7 @@ export default function RecordModal({
                     required
                     value={formData.title || ""}
                     onChange={(e) => handleInputChange("title", e.target.value)}
-                    placeholder="Bundeli Kalavrat Showcases Orchha Fresco Revivals..."
+                    placeholder="Bundelikalavritt Showcases Orchha Fresco Revivals..."
                     className="w-full bg-[#F8F4EA] border border-[#B89555]/40 rounded-sm px-3 py-2 text-xs font-sans"
                   />
                 </div>

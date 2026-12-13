@@ -38,7 +38,7 @@ export default function AdminLoginPage() {
     } catch (err) {
       setErrorMessage(
         err?.message ||
-          "Access Denied: Invalid credentials or account lacks administrative privileges."
+        "Access Denied: Invalid credentials or account lacks administrative privileges."
       );
     } finally {
       setIsLoading(false);
@@ -59,7 +59,7 @@ export default function AdminLoginPage() {
           </div>
           <div>
             <h1 className="font-serif text-lg font-bold tracking-wide text-[#F8F4EA] leading-tight">
-              BUNDELI KALAVRAT
+              Bundelikalavritt
             </h1>
             <p className="text-[10px] uppercase font-sans tracking-[0.2em] text-[#B89555]">
               Royal Atelier Administration
@@ -170,7 +170,7 @@ export default function AdminLoginPage() {
 
       {/* Footer */}
       <footer className="py-4 text-center text-[11px] text-[#72765A] border-t border-[#B89555]/15 bg-[#292522]/60">
-        Bundeli Kalavrat Atelier • Preserving 17th-Century Central Indian Classical Heritage
+        Bundelikalavritt Atelier • Preserving 17th-Century Central Indian Classical Heritage
       </footer>
     </div>
   );

@@ -656,7 +656,7 @@ export default function ProfileSection() {
                 Social Media Links & Digital Presence
               </h2>
               <p className="text-xs text-[#72765A] font-sans">
-                Official handles and profiles displayed across Bundeli Kalavrat public portals
+                Official handles and profiles displayed across Bundelikalavritt public portals
               </p>
             </div>
           </div>
@@ -937,8 +937,8 @@ export default function ProfileSection() {
                 />
                 <CheckCircle2
                   className={`w-4 h-4 absolute left-3 top-3 pointer-events-none ${formData.newPassword && formData.confirmPassword === formData.newPassword
-                      ? "text-emerald-600"
-                      : "text-[#B89555]"
+                    ? "text-emerald-600"
+                    : "text-[#B89555]"
                     }`}
                 />
               </div>

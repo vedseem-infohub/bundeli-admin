@@ -2,8 +2,8 @@ import AdminLoginPage from "@/components/auth/AdminLoginPage";
 import { AdminProvider } from "@/context/AdminContext";
 
 export const metadata = {
-  title: "Atelier Admin Sign In | Bundeli Kalavrat",
-  description: "Strict curatorial authentication for Bundeli Kalavrat administrators.",
+  title: "Atelier Admin Sign In | Bundelikalavritt",
+  description: "Strict curatorial authentication for Bundelikalavritt administrators.",
 };
 
 export default function LoginPage() {
