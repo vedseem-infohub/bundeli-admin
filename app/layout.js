@@ -1,9 +1,9 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Bundeli Kalavrat | Royal Atelier Admin Panel",
+  title: "Bundelikalavritt | Royal Atelier Admin Panel",
   description:
-    "Curatorial management system for Bundeli Kalavrat heritage artworks, banners, categories, patrons, news, and essays.",
+    "Curatorial management system for Bundelikalavritt heritage artworks, banners, categories, patrons, news, and essays.",
 };
 
 export default function RootLayout({ children }) {

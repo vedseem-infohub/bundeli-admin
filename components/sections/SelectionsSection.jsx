@@ -66,7 +66,7 @@ export default function SelectionsSection() {
     }
     const cleanPhone = phone.replace(/[^0-9]/g, "");
     const text = encodeURIComponent(
-      `Pranam ${sel.userName || "Patron"},\n\nWe received your selection inquiry for "${sel.artworkTitle}" from Bundeli Kalavrat Atelier. How may our master artisans assist you with dimensions or custom wasli commission?`
+      `Pranam ${sel.userName || "Patron"},\n\nWe received your selection inquiry for "${sel.artworkTitle}" from Bundelikalavritt Atelier. How may our master artisans assist you with dimensions or custom wasli commission?`
     );
     window.open(`https://wa.me/${cleanPhone}?text=${text}`, "_blank");
   };
@@ -209,10 +209,10 @@ export default function SelectionsSection() {
                     <td className="py-3.5 px-4 text-[#72765A] text-[11px]">
                       {sel.createdAt
                         ? new Date(sel.createdAt).toLocaleDateString("en-US", {
-                            month: "short",
-                            day: "numeric",
-                            year: "numeric",
-                          })
+                          month: "short",
+                          day: "numeric",
+                          year: "numeric",
+                        })
                         : "—"}
                     </td>
 

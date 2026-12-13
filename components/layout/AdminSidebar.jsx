@@ -141,7 +141,7 @@ export default function AdminSidebar() {
             </div>
             <div>
               <h1 className="font-serif text-lg font-bold tracking-wide text-[#F8F4EA] leading-tight">
-                BUNDELI KALAVRAT
+                Bundelikalavritt
               </h1>
               <p className="text-[10px] uppercase font-sans tracking-[0.2em] text-[#B89555]">
                 Royal Atelier Admin
@@ -164,34 +164,31 @@ export default function AdminSidebar() {
               <button
                 key={item.id}
                 onClick={() => setActiveTab(item.id)}
-                className={`w-full flex items-center justify-between px-3.5 py-2.5 rounded-sm text-xs font-sans transition-all text-left group cursor-pointer ${
-                  isActive
+                className={`w-full flex items-center justify-between px-3.5 py-2.5 rounded-sm text-xs font-sans transition-all text-left group cursor-pointer ${isActive
                     ? "bg-[#682C2C] text-[#F8F4EA] font-semibold shadow-md border-l-4 border-[#B89555]"
                     : "text-[#F8F4EA]/80 hover:bg-[#38332f] hover:text-[#F8F4EA]"
-                }`}
+                  }`}
               >
                 <div className="flex items-center gap-3">
                   <Icon
-                    className={`w-4 h-4 transition-colors ${
-                      isActive
+                    className={`w-4 h-4 transition-colors ${isActive
                         ? "text-[#B89555]"
                         : item.highlight
-                        ? "text-[#25D366]"
-                        : "text-[#B89555]/70 group-hover:text-[#B89555]"
-                    }`}
+                          ? "text-[#25D366]"
+                          : "text-[#B89555]/70 group-hover:text-[#B89555]"
+                      }`}
                   />
                   <span>{item.label}</span>
                 </div>
 
                 {item.badge !== null && item.badge !== undefined && (
                   <span
-                    className={`text-[10px] px-2 py-0.5 rounded-full font-mono font-semibold ${
-                      isActive
+                    className={`text-[10px] px-2 py-0.5 rounded-full font-mono font-semibold ${isActive
                         ? "bg-[#B89555] text-[#292522]"
                         : item.highlight
-                        ? "bg-[#25D366]/20 text-[#25D366] border border-[#25D366]/40"
-                        : "bg-[#3e3935] text-[#F8F4EA]/70"
-                    }`}
+                          ? "bg-[#25D366]/20 text-[#25D366] border border-[#25D366]/40"
+                          : "bg-[#3e3935] text-[#F8F4EA]/70"
+                      }`}
                   >
                     {item.badge}
                   </span>
@@ -222,9 +219,8 @@ export default function AdminSidebar() {
         <div className="flex items-center justify-between gap-3 px-2 pt-1">
           <button
             onClick={() => setActiveTab("profile")}
-            className={`flex items-center gap-2.5 min-w-0 text-left cursor-pointer p-1 -m-1 rounded-sm transition-colors hover:bg-[#38332f] group ${
-              activeTab === "profile" ? "bg-[#682C2C]/50" : ""
-            }`}
+            className={`flex items-center gap-2.5 min-w-0 text-left cursor-pointer p-1 -m-1 rounded-sm transition-colors hover:bg-[#38332f] group ${activeTab === "profile" ? "bg-[#682C2C]/50" : ""
+              }`}
             title="Edit Admin Profile & Contact Info"
           >
             <div className="w-8 h-8 rounded-full bg-[#682C2C] border border-[#B89555] flex items-center justify-center font-serif text-xs font-bold text-[#F8F4EA] shrink-0 group-hover:border-[#F8F4EA]">
